@@ -72,6 +72,15 @@ Non-exclusive commercial licence covering the full Git history (commits, commit 
 Also on Hugging Face: https://huggingface.co/datasets/bartekwop/scalac-code-dataset
 
 
+## Public demos
+
+Free AI skills from Scalac for IT and FDE hiring, in English and Polish. They are separate from the code dataset.
+
+- **For HR and recruiters:** [English](public-demos/cv-check-hr-en/SKILL.md) · [Polski](public-demos/cv-check-hr-pl/SKILL.md)
+- **For IT candidates (Career Upgrade FDE):** [English](public-demos/career-upgrade-fde-en/SKILL.md) · [Polski](public-demos/upgrade-kariery-fde-pl/SKILL.md)
+
+[How to use them](public-demos/README.md)
+
 ---
 
 **Keywords:** code dataset for LLM training, Scala training data, TypeScript training data, licensable source code dataset, Git history dataset, pull request dataset, Jira-linked PR dataset, issue-to-PR dataset, SWE-bench style data, coding agent training data, commercial code corpus, real-world software engineering data.
