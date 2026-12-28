@@ -13,7 +13,7 @@ Two free AI skills, one for each side of recruitment. They work in Claude, and i
 
 **How to use:** open the file, copy all of it, paste it into a new chat and add the CV and the job ad. In Claude you can also upload the skill folder as a ZIP in the skills settings.
 
-**Demo version:** 10 of 20 tips are visible, the rest are marked 🔒 with their topic only. For the 100% version contact Bartosz Wojtas: [LinkedIn](https://www.linkedin.com/in/bartosz-wojtas/) or bartosz.wojtas@scalac.io. Please do not send other people's CVs.
+**Demo version:** 10 of 20 tips are visible, the rest are marked 🔒 with their topic only. The hidden tips are not publicly available. Want to talk about CVs or FDE hiring? Contact Bartosz Wojtas: [LinkedIn](https://www.linkedin.com/in/bartosz-wojtas/) or bartosz.wojtas@scalac.io. Please do not send other people's CVs.
 
 The skills are plain text and send nothing to us; a CV goes only to the AI tool you paste it into. They do not decide about candidates. HR: only use a tool your company has approved.
 
@@ -28,6 +28,6 @@ Dwa darmowe skille AI, dla dwóch stron rekrutacji. Działają w Claude, a po wk
 
 **Jak użyć:** otwórz plik, skopiuj całość, wklej do nowego czatu i dodaj CV oraz ogłoszenie. W Claude możesz też wgrać folder skilla jako ZIP w ustawieniach skilli.
 
-**Wersja demo:** widać 10 z 20 wskazówek, pozostałe są oznaczone 🔒 i mają tylko temat. Po wersję 100% napisz do Bartosza Wojtasa: [LinkedIn](https://www.linkedin.com/in/bartosz-wojtas/) albo bartosz.wojtas@scalac.io. Nie wysyłaj cudzych CV.
+**Wersja demo:** widać 10 z 20 wskazówek, pozostałe są oznaczone 🔒 i mają tylko temat. Ukryte wskazówki nie są dostępne publicznie. Chcesz pogadać o CV albo rekrutacji FDE? Napisz do Bartosza Wojtasa: [LinkedIn](https://www.linkedin.com/in/bartosz-wojtas/) albo bartosz.wojtas@scalac.io. Nie wysyłaj cudzych CV.
 
 Skille to zwykły tekst i niczego nam nie wysyłają; CV trafia tylko do narzędzia AI, do którego je wklejasz. Nie decydują o kandydacie. HR: używaj tylko narzędzia, na które zgadza się Twoja firma.

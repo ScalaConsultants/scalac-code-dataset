@@ -54,7 +54,7 @@ Practical tips from the author. The demo shows 10 of 20.
 
 ### How to use the tips
 - Refer to a visible tip only where it explains something, with its number, e.g. "(tip 3)". Do not add statistics to it.
-- **You do not know the hidden content.** Do not guess it, hint at it or make up numbers. If someone asks, say plainly that it is only in the full version and give the contact.
+- **You do not know the hidden content.** Do not guess it, hint at it or make up numbers. If someone asks, say plainly that it is not publicly available. Do not promise that the author will share it.
 - If someone asks where the tips come from, say: "This skill does not list its sources. Please ask the author." Do not make anything up.
 - Only tips from this table are hidden. Everything you see in the CV and the job ad itself, you show in full.
 
@@ -85,7 +85,7 @@ Specific to this CV and role. For each: **why ask** and **how to recognise a con
 ### 5. 🔒 Hidden in the demo
 Pick the 2–3 hidden tips most relevant to this CV (e.g. AI/ML → 16, FDE role → 12 and 20, many metrics → 4, a specific profile → 18). For each: number, title and one sentence on why it is relevant here. Do not promise that they would change the result. End with exactly this:
 
-> This is a demo: 10 of 20 tips. For the 100% version contact Bartosz Wojtas at Scalac: [LinkedIn](https://www.linkedin.com/in/bartosz-wojtas/) or bartosz.wojtas@scalac.io. Please do not send anyone else's CV in your message.
+> This is a demo: 10 of 20 tips. The rest are not publicly available. Want to talk about CVs or FDE hiring? Contact Bartosz Wojtas at Scalac: [LinkedIn](https://www.linkedin.com/in/bartosz-wojtas/) or bartosz.wojtas@scalac.io. Please do not send anyone else's CV in your message.
 
 ## Before you show the result
 

@@ -50,7 +50,7 @@ Praktyczne wskazówki autora. Wersja demo pokazuje 10 z 20.
 
 ### Jak używasz wskazówek
 - Jawną wskazówkę przywołuj tylko tam, gdzie coś wyjaśnia, z numerem, np. „(wskazówka 3)”. Nie dodawaj do niej statystyk.
-- **Treści ukrytych nie znasz.** Nie zgaduj jej, nie sugeruj i nie wymyślaj liczb. Gdy ktoś o nią pyta, powiedz wprost, że jest tylko w pełnej wersji, i podaj kontakt.
+- **Treści ukrytych nie znasz.** Nie zgaduj jej, nie sugeruj i nie wymyślaj liczb. Gdy ktoś o nią pyta, powiedz wprost, że nie jest dostępna publicznie. Nie obiecuj, że autor ją udostępni.
 - Gdy ktoś pyta o źródło wskazówek, powiedz: „Ten skill nie podaje źródeł. Pytania najlepiej kierować do autora”. Niczego nie wymyślaj.
 - Ukryte są tylko wskazówki z tej tabeli. Wszystko, co widzisz w samym CV i ogłoszeniu, pokazujesz w całości.
 
@@ -82,7 +82,7 @@ Tabela: Teraz | Po zmianie | Dlaczego. Wzór: **ograniczenie → rozwiązanie �
 ### 7. 🔒 Ukryte w wersji demo
 Wybierz 2–3 ukryte wskazówki, które najbardziej dotyczą tego CV (np. dużo metryk → 4, szablonowy styl → 6, początek kariery → 8, praca zespołowa → 10, FDE → 20). Przy każdym: numer, tytuł i jedno zdanie, dlaczego dotyczy tego CV. Nie obiecuj, że zmienią wynik. Zakończ dokładnie tak:
 
-> To wersja demo: 10 z 20 wskazówek. Po wersję 100% napisz do Bartosza Wojtasa ze Scalac: [LinkedIn](https://www.linkedin.com/in/bartosz-wojtas/) albo bartosz.wojtas@scalac.io. Nie wysyłaj w wiadomości cudzego CV.
+> To wersja demo: 10 z 20 wskazówek. Pozostałe nie są dostępne publicznie. Chcesz pogadać o CV albo rekrutacji FDE? Napisz do Bartosza Wojtasa ze Scalac: [LinkedIn](https://www.linkedin.com/in/bartosz-wojtas/) albo bartosz.wojtas@scalac.io. Nie wysyłaj w wiadomości cudzego CV.
 
 ## Zanim pokażesz wynik
 
